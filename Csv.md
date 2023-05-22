@@ -1,0 +1,1 @@
+Eines meiner ersten Projekte war das Auslesen von CSV-Dateien. Hier sind mir diverse Funktionalitäten aufgefallen, die sich stetig wiederholt haben. Mit der Zeit habe ich eine kleine Funktionssammlung erstellt, die mir bis heute leicht fallen, CSV-Dateien einfach zu verarbeiten.

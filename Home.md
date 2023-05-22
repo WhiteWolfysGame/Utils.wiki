@@ -2,3 +2,4 @@ Die Utils-Library ist eine Zusammenstellung verschiedenster Funktionen, die mir 
 
 Folgende Funktionen sind inzwischen in dieser Library zu finden:
 * [CSV](https://github.com/WhiteWolfysGame/Utils/wiki/Csv)
+* [ExtendedStopwatch](https://github.com/WhiteWolfysGame/Utils/wiki/ExtendedStopwatch)

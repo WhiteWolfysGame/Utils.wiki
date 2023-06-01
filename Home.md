@@ -6,3 +6,4 @@ Folgende Funktionen sind inzwischen in dieser Library zu finden:
 * [ExtendedStopwatch](https://github.com/WhiteWolfysGame/Utils/wiki/ExtendedStopwatch)
 * [Json](https://github.com/WhiteWolfysGame/Utils/wiki/Json)
 * [YouTube](https://github.com/WhiteWolfysGame/Utils/wiki/YouTube)
+* [Twitch](https://github.com/WhiteWolfysGame/Utils/wiki/Twitch)

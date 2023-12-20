@@ -4,3 +4,5 @@ In diese Klasse habe ich folgende Funktionen definiert, die dabei nützlich ware
 - Name der überprüften Playlist geben lassen sowie eine vollständige Liste der Videos
 - Überprüfen, ob ein bestimmter Kanal existiert
 - Neueste Videos abrufen von einem oder mehreren bestimmten Kanälen
+
+Zuzüglich kann nun auch ein Musikvideo überprüft werden.
